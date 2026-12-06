@@ -1,408 +1,364 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amirkhan Mullabaev &mdash; Senior Frontend Engineer</title>
-  <meta name="description"
-    content="Frontend engineer with 9+ years of experience. I work mostly with React and TypeScript — spent the last 5+ years building large-scale web apps for enterprise clients.">
-  <meta name="googlebot" content="index, follow" />
-  <link rel="canonical" href="https://amullabaev.dev" />
+  <title>Amirkhan Mullabaev — Senior Frontend Engineer</title>
+  <meta name="description" content="Senior frontend engineer, 9 years in. Mostly React and TypeScript, with five-plus years on large enterprise web apps.">
   <meta name="theme-color" content="#01696f">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://amullabaev.dev">
-  <meta property="og:title" content="Amirkhan Mullabaev — Senior Frontend Engineer">
-  <meta property="og:description"
-    content="Frontend engineer with 9+ years of experience. I work mostly with React and TypeScript — spent the last 5+ years building large-scale web apps for enterprise clients.">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Amirkhan Mullabaev — Senior Frontend Engineer">
-  <meta name="twitter:description"
-    content="Frontend engineer with 8+ years of experience. I work mostly with React and TypeScript — spent the last 5+ years building large-scale web apps for enterprise clients.">
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2301696f'/><text x='50' y='68' text-anchor='middle' font-size='52' font-family='sans-serif' font-weight='700' fill='white'>AM</text></svg>">
-  <link rel="apple-touch-icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2301696f'/><text x='50' y='68' text-anchor='middle' font-size='52' font-family='sans-serif' font-weight='700' fill='white'>AM</text></svg>">
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Google fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
-    rel="stylesheet">
-
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Amirkhan Mullabaev",
-      "url": "https://amullabaev.dev",
-      "jobTitle": "Senior Frontend Engineer",
-      "description": "Frontend engineer with 8+ years of experience. I work mostly with React and TypeScript — spent the last 5+ years building large-scale web apps for enterprise clients.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Krakow",
-        "addressCountry": "PL"
-      },
-      "sameAs": [
-        "https://linkedin.com/in/amullabaev",
-        "https://github.com/amullabaev"
-      ],
-      "knowsAbout": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "Frontend Engineering"
-      ]
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #161616;
+      --muted: #5c5c5c;
+      --rule: #e4e4e1;
+      --accent: #01696f;
+      --max: 44rem;
     }
-  </script>
-</head>
 
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #121212;
+        --text: #ececec;
+        --muted: #a0a0a0;
+        --rule: #2c2c2c;
+        --accent: #5fb3b8;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #121212;
+      --text: #ececec;
+      --muted: #a0a0a0;
+      --rule: #2c2c2c;
+      --accent: #5fb3b8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: clamp(3rem, 8vw, 5.5rem) 1rem 3rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover { text-decoration-thickness: 2px; }
+
+    h1, h2, h3, p, ul { margin: 0; }
+
+    .name {
+      font-size: clamp(2.25rem, 6vw, 3rem);
+      font-weight: 650;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .role {
+      margin-top: 0.5rem;
+      color: var(--muted);
+    }
+
+    .lede {
+      margin-top: 1.75rem;
+      font-size: 1.1875rem;
+      line-height: 1.5;
+      max-width: 36rem;
+    }
+
+    .actions {
+      margin-top: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem 1.5rem;
+    }
+
+    /* The CV is the one action the page wants you to take, so it is the only filled button. */
+    .btn {
+      display: inline-block;
+      padding: 0.65rem 1.1rem;
+      border-radius: 6px;
+      background: var(--accent);
+      color: var(--bg);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .btn:hover { filter: brightness(1.08); }
+
+    section {
+      margin-top: clamp(3rem, 7vw, 4.5rem);
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    h2 {
+      font-size: 1.125rem;
+      font-weight: 650;
+      margin-bottom: 1.5rem;
+    }
+
+    .about p + p { margin-top: 1rem; }
+
+    .skills dl {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem 1.5rem;
+      margin: 0;
+    }
+
+    @media (min-width: 40rem) {
+      .skills dl { grid-template-columns: 9rem 1fr; }
+    }
+
+    .skills dt { color: var(--muted); }
+    .skills dd { margin: 0; }
+
+    .job {
+      display: grid;
+      gap: 0.75rem 2rem;
+    }
+
+    .job + .job {
+      margin-top: 2.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    @media (min-width: 40rem) {
+      .job { grid-template-columns: 12rem 1fr; }
+    }
+
+    .job__head {
+      color: var(--muted);
+      font-size: 0.9375rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .job__head p + p { margin-top: 0.15rem; }
+    .job__company { color: var(--text); font-weight: 600; font-size: 1rem; }
+
+    .job ul {
+      padding-left: 1.1rem;
+      max-width: 40rem;
+    }
+
+    .job li::marker { color: var(--muted); }
+    .job li + li { margin-top: 0.6rem; }
+
+    .cert img {
+      display: block;
+      width: 5.5rem;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+
+    .cert p + p { margin-top: 0.75rem; }
+
+    .cert__item + .cert__item {
+      margin-top: 2.5rem;
+      padding-top: 2.5rem;
+      border-top: 1px solid var(--rule);
+    }
+
+    .contact dl {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.25rem 1.5rem;
+      margin: 0;
+    }
+
+    @media (min-width: 40rem) {
+      .contact dl { grid-template-columns: 9rem 1fr; gap: 0.75rem 1.5rem; }
+    }
+
+    .contact dt { color: var(--muted); }
+    .contact dd { margin: 0; }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 2rem 1rem 3rem;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    @media print {
+      :root { --bg: #fff; --text: #000; --muted: #444; --rule: #ccc; --accent: #000; }
+      .actions .btn, .cert, .skip { display: none; }
+      section { break-inside: avoid; }
+    }
+
+    .skip {
+      position: absolute;
+      left: -9999px;
+    }
+
+    .skip:focus {
+      left: 1rem;
+      top: 1rem;
+      background: var(--bg);
+      padding: 0.5rem 0.75rem;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
 <body>
 
-  <a href="#main-content" class="skip-link">Skip to content</a>
+  <a href="#main" class="skip">Skip to content</a>
 
-  <header role="banner">
-    <nav class="site-nav" aria-label="Main navigation">
-      <div class="nav__inner">
-        <div class="nav__logo">
-          <!-- placeholder -->
-          <a href="#"></a>
-        </div>
-        <div class="nav__links">
-          <a href="#">Resume</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#experience">Experience</a>
-          <a href="#other">Other</a>
-          <a href="#projects">Pet projects</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="nav__actions">
-          <button class="nav__theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
-            <svg class="icon-moon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-            </svg>
-            <svg class="icon-sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <circle cx="12" cy="12" r="4" />
-              <path
-                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-            </svg>
-          </button>
-          <button class="nav__burger" id="nav-burger" type="button" aria-expanded="false"
-            aria-controls="nav-mobile-menu" aria-label="Open menu">
-            <svg class="icon-menu" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <line x1="4" x2="20" y1="6" y2="6" />
-              <line x1="4" x2="20" y1="12" y2="12" />
-              <line x1="4" x2="20" y1="18" y2="18" />
-            </svg>
-            <svg class="icon-close" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M18 6 6 18" />
-              <path d="m6 6 12 12" />
-            </svg>
-          </button>
-        </div>
+  <main id="main" class="page">
+
+    <header>
+      <h1 class="name">Amirkhan Mullabaev</h1>
+      <p class="role">Full-stack developer, frontend focus. Krakow, Poland.</p>
+      <p class="lede">I build web apps, mostly the frontend, mostly in React and TypeScript. I've done this since 2016, and I work with AI tools too.</p>
+      <div class="actions">
+        <a href="cv.pdf" download="Amirkhan_Mullabaev_Senior_React_CV.pdf">Download CV (PDF)</a>
+        <a href="mailto:a.mullabaev@gmail.com">a.mullabaev@gmail.com</a>
       </div>
-      <div class="nav__mobile-menu" id="nav-mobile-menu">
-        <a href="#">Resume</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-        <a href="#other">Other</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
+    </header>
 
-  <main id="main-content">
+    <section class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <p>I'm a full-stack developer who focuses on the frontend. React and Vue with TypeScript are my main tools. I've also written backend services, set up CI/CD pipelines and worked on microfrontends.</p>
+      <p>I'm an AI practitioner. I work with Claude and OpenAI tools, and I hold certifications from both.</p>
+    </section>
 
-    <section class="hero" aria-label="Introduction">
-      <div class="hero__content">
-        <p class="hero__role">Full-stack developer, frontend focus</p>
-        <h1 class="hero__name">Amirkhan Mullabaev</h1>
-        <p class="hero__tagline">
-          I build web apps, mostly the frontend, mostly in React and TypeScript.<br>
-          Full-stack, with the most time spent on the frontend. Since 2016.<br>
-          AI practitioner. I work with Claude and OpenAI tools.
-        </p>
-        <div class="hero__cta">
-          <a href="#experience" class="btn btn--primary">View Projects</a>
-          <a href="cv.pdf" class="btn btn--outline" download="Amirkhan_Mullabaev_Senior_React_CV.pdf">Download CV</a>
+    <section class="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <dl>
+        <dt>Frontend</dt>
+        <dd>React, Vue, TypeScript, JavaScript, HTML, CSS, SCSS, Tailwind CSS</dd>
+
+        <dt>Backend</dt>
+        <dd>Node.js, Python FastAPI, Java Spring, REST APIs, microservices, AWS Lambda, AWS S3</dd>
+
+        <dt>Tooling</dt>
+        <dd>Vite, ESLint, Prettier, SonarQube, Git, Jira, Figma</dd>
+
+        <dt>Testing and process</dt>
+        <dd>Jest, Playwright, Jasmine, CI/CD, microfrontends, Agile, SAFe, Scrum</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+
+      <article class="job">
+        <div class="job__head">
+          <p class="job__company">EPAM</p>
+          <p>Senior Software Engineer, Krakow</p>
+          <p>Nov 2019 – now</p>
         </div>
+        <ul>
+          <li>Made slow React and Vue apps 4x faster to load, through profiling, refactoring and optimizing how critical resources load.</li>
+          <li>Built microfrontend apps from scratch, set up CI/CD pipelines, and kept quality up with unit, acceptance and integration tests, checked against SonarQube reports.</li>
+          <li>Built the frontend for a search engine for scientific documents, a client-side PDF generator, and AWS Lambda and S3 integrations. Handled most coordination with external teams.</li>
+          <li>Led communication with cross-functional teams and stakeholders to keep delivery on track.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__head">
+          <p class="job__company">Zensoft KG</p>
+          <p>Software Engineer, Bishkek</p>
+          <p>Jan 2018 – Oct 2019</p>
+        </div>
+        <ul>
+          <li>Built and maintained ERP systems for oil and gas companies, mostly in Ember.js, React and Spring Boot.</li>
+          <li>Led development of three critical apps and one shared library.</li>
+          <li>Mentored junior developers and worked on backend code across several products.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__head">
+          <p class="job__company">NambaSoft</p>
+          <p>Software Engineer, Bishkek</p>
+          <p>Apr 2017 – Dec 2017</p>
+        </div>
+        <ul>
+          <li>Took a mobile payment app from zero to a working prototype in under a year. Worked directly with the customer and integrated the app into a superapp host (Angular, TypeScript, Node.js, Express).</li>
+          <li>Integrated a major payment provider so users could pay for ads inside the app.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__head">
+          <p class="job__company">Velox Software</p>
+          <p>Software Engineer, Bishkek</p>
+          <p>Aug 2016 – Apr 2017</p>
+        </div>
+        <ul>
+          <li>Migrated an Electron.js language-learning desktop app from AngularJS to Angular 2, with refactoring along the way (Angular, Electron.js, TypeScript, SCSS).</li>
+          <li>Built interactive mini-games for kids as part of the learning path.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cert" aria-labelledby="cert-heading">
+      <h2 id="cert-heading">Certifications</h2>
+
+      <div class="cert__item">
+        <a href="https://www.credly.com/badges/8f13ed5c-dd63-44f1-8289-dbdd8c26b042" target="_blank" rel="noopener">
+          <img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" alt="Claude Certified Architect – Foundations badge" loading="lazy" width="88" height="88">
+        </a>
+        <p>Claude Certified Architect – Foundations. Designing and building production applications with Claude Code, the Claude Agent SDK, the Claude API and MCP.</p>
+        <p><a href="https://www.credly.com/badges/8f13ed5c-dd63-44f1-8289-dbdd8c26b042" target="_blank" rel="noopener">View credential</a></p>
+      </div>
+
+      <div class="cert__item">
+        <a href="https://www.credential.net/760f9be1-d70a-40de-bd28-cf818423a555" target="_blank" rel="noopener">
+          <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/200592014" alt="OpenAI Partner Network Technical Practitioner badge" loading="lazy" width="88" height="88">
+        </a>
+        <p>OpenAI Partner Network, Technical Practitioner.</p>
+        <p><a href="https://www.credential.net/760f9be1-d70a-40de-bd28-cf818423a555" target="_blank" rel="noopener">View credential</a></p>
       </div>
     </section>
 
-    <section class="about" id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading" class="section-heading">About</h2>
-      <div class="about__body">
-        <p>I'm a full-stack developer who focuses on the frontend. React and Vue with TypeScript are my main tools. I've
-          also written backend services, set up CI/CD pipelines and worked on microfrontends.</p>
-        <p>I'm an AI practitioner. I work with Claude and OpenAI tools, and I hold certifications from both.</p>
-      </div>
-    </section>
+    <section class="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <dl>
+        <dt>Location</dt>
+        <dd>Krakow, Poland</dd>
 
-    <section class="skills" id="skills" aria-labelledby="skills-heading">
-      <h2 id="skills-heading" class="section-heading">Skills</h2>
-      <div class="skills__groups">
-        <div class="skills__group">
-          <p class="skills__group-label">Frontend</p>
-          <div class="skills__chips">
-            <span class="chip">React.JS</span>
-            <span class="chip">Vue.JS</span>
-            <span class="chip">TypeScript</span>
-            <span class="chip">JavaScript</span>
-            <span class="chip">HTML</span>
-            <span class="chip">CSS</span>
-            <span class="chip">SCSS</span>
-            <span class="chip">Tailwind CSS</span>
-          </div>
-        </div>
-        <div class="skills__group">
-          <p class="skills__group-label">Backend</p>
-          <div class="skills__chips">
-            <span class="chip">Node.JS</span>
-            <span class="chip">Python FastAPI</span>
-            <span class="chip">Java Spring</span>
-            <span class="chip">RESTful API</span>
-            <span class="chip">Microservices</span>
-            <span class="chip">AWS Lambda</span>
-            <span class="chip">AWS S3</span>
-          </div>
-        </div>
-        <div class="skills__group">
-          <p class="skills__group-label">Tooling</p>
-          <div class="skills__chips">
-            <span class="chip">Vite</span>
-            <span class="chip">ESLint</span>
-            <span class="chip">Prettier</span>
-            <span class="chip">SonarQube</span>
-            <span class="chip">Git</span>
-            <span class="chip">Jira</span>
-            <span class="chip">Figma</span>
-          </div>
-        </div>
-        <div class="skills__group">
-          <p class="skills__group-label">Testing &amp; Process</p>
-          <div class="skills__chips">
-            <span class="chip">Jest</span>
-            <span class="chip">Playwright</span>
-            <span class="chip">Jasmine</span>
-            <span class="chip">CI/CD</span>
-            <span class="chip">Microfrontends</span>
-            <span class="chip">Agile</span>
-            <span class="chip">SAFe</span>
-            <span class="chip">Scrum</span>
-          </div>
-        </div>
-      </div>
-    </section>
+        <dt>Email</dt>
+        <dd><a href="mailto:a.mullabaev@gmail.com">a.mullabaev@gmail.com</a></dd>
 
-    <section class="experience" id="experience" aria-labelledby="experience-heading">
-      <h2 id="experience-heading" class="section-heading">Experience</h2>
-      <div class="timeline">
+        <dt>LinkedIn</dt>
+        <dd><a href="https://linkedin.com/in/amullabaev" target="_blank" rel="noopener">linkedin.com/in/amullabaev</a></dd>
 
-        <article class="timeline__item">
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <div>
-                <h3 class="timeline__company">EPAM</h3>
-                <p class="timeline__meta">Senior Software Engineer &middot; Krakow, Poland</p>
-              </div>
-              <p class="timeline__period">Nov 2019 &ndash; Present</p>
-            </div>
-            <ul class="timeline__bullets">
-              <li class="timeline__bullet">Took slow React and Vue apps and and increased page load speed making it 4x
-                faster through profiling
-                and refactoring as well as critical resources loading optimization.</li>
-              <li class="timeline__bullet">Built number of microfrontend apps from scratch, integrated critical
-                functionality across multiple
-                projects, set up CI/CD pipelines, and
-                kept quality in check with unit, acceptance, and integration tests also relying on SonarQube reports.
-              </li>
-              <li class="timeline__bullet">Worked on developing a frontend part for a search engine for scientific
-                documents, a client-side PDF generator,
-                and AWS Lambda/S3 integrations; also handled most of the coordination with external teams.</li>
-              <li class="timeline__bullet">Led communications with cross-functional teams and stakeholders to ensure
-                smooth project delivery.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="timeline__item">
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <div>
-                <h3 class="timeline__company">Zensoft KG</h3>
-                <p class="timeline__meta">Software Engineer &middot; Bishkek, Kyrgyzstan</p>
-              </div>
-              <p class="timeline__period">Jan 2018 &ndash; Oct 2019</p>
-            </div>
-            <ul class="timeline__bullets">
-              <li class="timeline__bullet">Built and maintained ERP systems for oil and gas companies using mostly
-                Ember.js, React, and Spring Boot.</li>
-              <li class="timeline__bullet">Led and maintained development of three critical apps and one common library
-              </li>
-              <li class="timeline__bullet">Mentored a number of junior devs and participated in backend work across
-                several products.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="timeline__item">
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <div>
-                <h3 class="timeline__company">NambaSoft</h3>
-                <p class="timeline__meta">Software Engineer &middot; Bishkek, Kyrgyzstan</p>
-              </div>
-              <p class="timeline__period">Apr 2017 &ndash; Dec 2017</p>
-            </div>
-            <ul class="timeline__bullets">
-              <li class="timeline__bullet">Worked on a mobile payment app from zero to working prototype in under a
-                year, met with the customer, intergrated the app into a superapp host
-                (Angular, TypeScript, Node.js, Express).</li>
-              <li class="timeline__bullet">Integrated with a major payment provider so users could pay for ads directly
-                in the app.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="timeline__item">
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <div>
-                <h3 class="timeline__company">Velox Software</h3>
-                <p class="timeline__meta">Software Engineer &middot; Bishkek, Kyrgyzstan</p>
-              </div>
-              <p class="timeline__period">Aug 2016 &ndash; Apr 2017</p>
-            </div>
-            <ul class="timeline__bullets">
-              <li class="timeline__bullet">Migrated an Electron.js desktop language-learning app from AngularJS to
-                Angular 2, also doing refactoring and adaptation work (Angular, Electron.js, TypeScript, SCSS).</li>
-              <li class="timeline__bullet">Built interactive mini-games for kids as part of the learning path.
-              </li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section class="other" id="other" aria-labelledby="other-heading">
-      <h2 id="other-heading" class="section-heading">Other</h2>
-      <div class="projects__grid">
-
-        <article class="timeline__item">
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <div>
-                <h3 class="timeline__company">Claude Certified Architect - Foundations</h3>
-              </div>
-            </div>
-            <a href="https://www.credly.com/badges/8f13ed5c-dd63-44f1-8289-dbdd8c26b042" target="_blank">
-              <img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" loading="lazy"
-                alt="Claude AI Certified Badge" class="other__badge">
-            </a>
-            <p>The Claude Certified Architect – Foundations credential is designed for solution architects. Earners can
-              design and build production-grade applications with Claude using Claude Code, the Claude Agent SDK, the
-              Claude
-              API, and MCP.
-              <a href="https://www.credly.com/badges/8f13ed5c-dd63-44f1-8289-dbdd8c26b042" target="_blank">More...</a>
-            </p>
-          </div>
-        </article>
-
-        <article class="timeline__item">
-          <div class="timeline__content">
-            <div class="timeline__header">
-              <div>
-                <h3 class="timeline__company">OpenAI Partner Network &ndash; Technical Practitioner</h3>
-              </div>
-            </div>
-            <a href="https://www.credential.net/760f9be1-d70a-40de-bd28-cf818423a555" target="_blank">
-              <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/200592014" loading="lazy"
-                alt="OpenAI Partner Network Technical Practitioner badge" class="other__badge">
-            </a>
-            <p>OpenAI Partner Network, Technical Practitioner.
-              <a href="https://www.credential.net/760f9be1-d70a-40de-bd28-cf818423a555" target="_blank">More...</a>
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="projects" id="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading" class="section-heading">Pet projects</h2>
-      <div class="projects__grid">
-
-        <!-- <article class="project-card">
-          <div>
-            <h3 class="project-card__title">[PLACEHOLDER: Project name]</h3>
-            <p class="project-card__stack">[PLACEHOLDER: tech stack, e.g. React &middot; TypeScript &middot; Node.js]
-            </p>
-          </div>
-          <p class="project-card__description">[PLACEHOLDER: one-line description of what this project does]</p>
-          <div class="project-card__links">
-            <a class="project-link" href="#" target="_blank">GitHub &#8599;</a>
-            <a class="project-link" href="#" target="_blank">Live &#8599;</a>
-          </div>
-        </article> -->
-
-        <article class="project-card">
-          <div>
-            <h3 class="project-card__title">To be added soon</h3>
-            <p class="project-card__stack"></p>
-          </div>
-          <p class="project-card__description"></p>
-          <div class="project-card__links">
-            <a class="project-link" href="#" target="_blank"></a>
-            <a class="project-link" href="#" target="_blank"></a>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading" class="section-heading">Contact</h2>
-      <div class="contact__links">
-        <div class="contact__item">
-          <span class="contact__label">Location</span>
-          <span class="contact__value contact__value--plain">Krakow, Poland</span>
-        </div>
-        <div class="contact__item">
-          <span class="contact__label">Email</span>
-          <a class="contact__value" href="mailto:a.mullabaev@gmail.com" target="_blank">a.mullabaev@gmail.com</a>
-        </div>
-        <div class="contact__item">
-          <span class="contact__label">LinkedIn</span>
-          <a class="contact__value" href="https://linkedin.com/in/amullabaev"
-            target="_blank">linkedin.com/in/amullabaev</a>
-        </div>
-        <div class="contact__item">
-          <span class="contact__label">GitHub</span>
-          <a class="contact__value" href="https://github.com/amullabaev" target="_blank">github.com/amullabaev</a>
-        </div>
-      </div>
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/amullabaev" target="_blank" rel="noopener">github.com/amullabaev</a></dd>
+      </dl>
     </section>
 
   </main>
 
-  <footer class="site-footer" role="contentinfo">
-    <p>&copy; <span id="footer-year"></span> Amirkhan Mullabaev.</p>
+  <footer>
+    Amirkhan Mullabaev
   </footer>
 
-  <script src="main.js" defer></script>
 </body>
-
 </html>
